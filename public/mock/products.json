@@ -1,0 +1,62 @@
+[
+  {
+    "id": "101",
+    "name": "Bamboo Weave Basket",
+    "price": 1200,
+    "category": "Baskets",
+    "image": "https://st.hzcdn.com/simgs/7751177603d85f83_9-4349/home-design.jpg",
+    "description": "Hand-woven bamboo basket from the North-East, ideal for storage and decor.",
+    "artisan": "Artisan A",
+    "approved": true,
+    "featured": true,
+    "hidden": false
+  },
+  {
+    "id": "102",
+    "name": "Warli Art Canvas",
+    "price": 2500,
+    "category": "Textiles",
+    "image": "https://hemcrafts.com/wp-content/uploads/2020/06/Warli-Folk-Art-Painting-Square-update.jpg",
+    "description": "Traditional Warli painting on canvas using natural pigments.",
+    "artisan": "Artisan B",
+    "approved": true,
+    "featured": true,
+    "hidden": false
+  },
+  {
+    "id": "103",
+    "name": "Tribal Bead Necklace",
+    "price": 850,
+    "category": "Jewellery",
+    "image": "https://a.1stdibscdn.com/large-mali-terracotta-tribal-bead-necklace-by-claire-ginioux-paris-france-for-sale-picture-4/f_17782/f_117087611651626013956/beaded_necklace2507f_master.jpg",
+    "description": "Colorful bead necklace inspired by Santhal motifs.",
+    "artisan": "Artisan C",
+    "approved": true,
+    "featured": false,
+    "hidden": false
+  },
+  {
+    "id": "104",
+    "name": "Carved Wooden Mask",
+    "price": 3200,
+    "category": "Woodcraft",
+    "image": "https://i.etsystatic.com/21245685/r/il/d3bc1f/2683741054/il_fullxfull.2683741054_rqds.jpg",
+    "description": "Hand-carved mask used in traditional folk performances.",
+    "artisan": "Artisan A",
+    "approved": false,
+    "featured": false,
+    "hidden": false
+  },
+  {
+    "id": "105",
+    "name": "Terracotta Pot Set",
+    "price": 1500,
+    "category": "Pottery",
+    "image": "https://lushliving.in/wp-content/uploads/2024/01/Weixin-Image_202309181425081.jpg",
+    "description": "Set of two terracotta planters with etched patterns.",
+    "artisan": "Artisan B",
+    "approved": true,
+    "featured": false,
+    "hidden": false
+  }
+]
